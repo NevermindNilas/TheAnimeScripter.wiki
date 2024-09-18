@@ -4,8 +4,8 @@ For this purpose I've created a step by step tutorial on how to do it automatica
 ## Installation Steps
 
 1. **Download the Correct Release**
-   - If you have an **Nvidia GPU**, download the **full release** from the release page.
-   - If you do **not have an Nvidia GPU**, download the **lite release** from the release page.
+   - If you have an **Nvidia GPU**, download the **full release** from [here](https://github.com/NevermindNilas/TheAnimeScripter/releases).
+   - If you do **not have an Nvidia GPU**, download the **lite release** from [here](https://github.com/NevermindNilas/TheAnimeScripter/releases).
 
 2. **Access the AppData Folder**
    - Navigate to the following directory on your computer:
