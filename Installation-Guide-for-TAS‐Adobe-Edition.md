@@ -1,5 +1,3 @@
-# Installation Guide for The Anime Scripter
-
 Whilst TAS should typically download the backend automatically, due to Github's innate resource limitations this process can fail.
 For this purpose I've created a step by step tutorial on how to do it automatically yourself.
 
