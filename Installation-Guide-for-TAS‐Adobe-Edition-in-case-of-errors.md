@@ -44,7 +44,7 @@ Your final path should still be:
 2. Navigate to the `TAS-Portable` directory
 3. Execute the following command:
    ```bash
-   .\python.exe .\main.py --download_requirements
+   .\python.exe .\main.py --download_requirements windows-lite
    ```
 4. Wait for the dependency installation to complete
 
